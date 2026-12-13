@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Light Pier — a dawn-to-dusk fishing day</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #16222e; }
+  body { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  canvas { display: block; border-radius: 6px; box-shadow: 0 18px 60px rgba(0,0,0,0.55); cursor: crosshair; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<canvas id="lake" width="1280" height="800" aria-label="First Light Pier fishing game"></canvas>
+<p id="status" class="sr-only" role="status" aria-live="polite"></p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
